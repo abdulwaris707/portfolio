@@ -1,246 +1,131 @@
 /**
- * Premium Web Developer Showcase & Gallery Lightbox Engine
- * Abdul Waris — Selected Projects Module
+ * Selected work. To add a project, add an entry here and put
+ * desktop.webp (1440x900) and phone.webp (390x844) in public/projects/<id>/.
  */
-
-const projectsData = [
+export const projects = [
   {
-    number: "01 / 05",
-    id: "nexora",
-    name: "Nexora",
-    tagline: "SaaS Analytics Dashboard",
-    category: "dashboard",
-    description: "A commercial-grade SaaS Analytics Dashboard web application designed with modern enterprise guidelines. Features interactive monthly area and donut charts, client-side SPA routing, dynamic range filters, and a global command search palette.",
-    technologies: ["HTML", "CSS", "JavaScript", "Chart.js", "LocalStorage"],
-    url: "https://nexora-wariz777.vercel.app/",
-    layout: "layout-left",
-    bgClass: "nexora-bg",
-    screenshot: "projects/nexora/hero.png",
-    caption: "Nexora SaaS Dashboard — Desktop Overview"
+    id: 'dukaan',
+    name: 'Dukaan Manager',
+    kind: 'Shop billing and stock',
+    text: 'Billing, stock, customer credit and expenses for a small shop. It works offline, so the counter keeps moving when the internet doesn’t.',
+    built: 'React',
+    url: 'https://dukaan-manager-one.vercel.app/',
   },
   {
-    number: "02 / 05",
-    id: "velora",
-    name: "Velora",
-    tagline: "Personal Finance Manager",
-    category: "dashboard",
-    description: "A comprehensive personal finance application designed for real-time transactions logging, budget tracking, credit card utilization meters, and currency configurations.",
-    technologies: ["HTML", "CSS", "JavaScript", "Chart.js", "LocalStorage"],
-    url: "https://velora-wariz777.vercel.app/",
-    layout: "layout-right",
-    bgClass: "velora-bg",
-    screenshot: "projects/velora/hero.png",
-    caption: "Velora Personal Finance — Desktop Dashboard"
+    id: 'nexora',
+    name: 'Nexora',
+    kind: 'Analytics dashboard',
+    text: 'Revenue, customers, products and orders in one dark workspace. Press Ctrl K to search all of it, or change the date range and watch the charts redraw.',
+    built: 'JavaScript, Chart.js',
+    url: 'https://nexora-wariz777.vercel.app/',
   },
   {
-    number: "03 / 05",
-    id: "lumora",
-    name: "Lumora",
-    tagline: "Premium Luxury E-Commerce",
-    category: "e-commerce",
-    description: "A refined luxury essentials e-commerce landing page and catalog platform built around quiet luxury branding, product discovery filters, and checkout cart drawers.",
-    technologies: ["HTML", "CSS", "JavaScript", "Lucide Icons"],
-    url: "https://lumora-tau-flax.vercel.app/",
-    layout: "layout-left",
-    bgClass: "lumora-bg",
-    screenshot: "projects/lumora/hero.png",
-    caption: "Lumora E-Commerce — Desktop Editorial Homepage"
+    id: 'brightstar',
+    name: 'Bright Star',
+    kind: 'School portal',
+    text: 'One portal for the office, teachers, students and parents. Attendance, marks, timetables, fee invoices and payroll all live here.',
+    built: 'Next.js',
+    url: 'https://bright-star-school-portal.vercel.app/',
   },
   {
-    number: "04 / 05",
-    id: "haven",
-    name: "Haven",
-    tagline: "Architecture & Property Marketplace",
-    category: "real-estate",
-    description: "A luxury real-estate property search marketplace and architectural catalog connecting buyer inquiries with advisors, location exploration guides, and seller profiles.",
-    technologies: ["HTML", "CSS", "JavaScript", "Responsive Design"],
-    url: "https://haven-blush.vercel.app/",
-    layout: "layout-center",
-    bgClass: "haven-bg",
-    screenshot: "projects/haven/hero.png",
-    caption: "Haven Real Estate — Desktop Property Discover Grid"
+    id: 'lumora',
+    name: 'Lumora',
+    kind: 'Fashion store',
+    text: 'A clothing shop with the parts shoppers notice when they are missing: product search, a wishlist, and a bag that stays out of the way until it is needed.',
+    built: 'HTML, CSS, JavaScript',
+    url: 'https://lumora-tau-flax.vercel.app/',
   },
   {
-    number: "05 / 05",
-    id: "diyar",
-    name: "Diyar",
-    tagline: "Solid Timber Showroom",
-    category: "web",
-    description: "A premium solid timber furniture atelier showroom website presenting workspace and furniture collections, material finishes, and workspace showrooms.",
-    technologies: ["HTML", "CSS", "JavaScript", "React Core"],
-    url: "https://diyar-q4xh.vercel.app/",
-    layout: "layout-right",
-    bgClass: "diyar-bg",
-    screenshot: "projects/diyar/hero.png",
-    caption: "Diyar Furniture Showroom — Desktop Atelier Collection"
-  }
+    id: 'wessmaacrm',
+    name: 'Wessmaa CRM',
+    kind: 'Sales pipeline',
+    text: 'Helps sales teams find local businesses on Google Maps, organise them as leads and follow each one through to a sale.',
+    built: 'React',
+    url: 'https://wessmaa-crm.vercel.app/',
+  },
+  {
+    id: 'velora',
+    name: 'Velora',
+    kind: 'Personal finance',
+    text: 'A money tracker that starts from rupees, not dollars. Log a transaction, set a budget or a savings goal, and see where the month went.',
+    built: 'JavaScript, Chart.js',
+    url: 'https://velora-wariz777.vercel.app/',
+  },
+  {
+    id: 'worklink',
+    name: 'WorkLink',
+    kind: 'Service marketplace',
+    text: 'Find an electrician, cleaner or tutor, compare prices and reviews, book a time and chat before they arrive.',
+    built: 'Next.js',
+    url: 'https://work-link-xi.vercel.app/',
+  },
+  {
+    id: 'haven',
+    name: 'Haven',
+    kind: 'Property marketplace',
+    text: 'Homes across Islamabad, Lahore and Karachi, priced in crore. Search by city or sector, save the ones you like, and compare them side by side.',
+    built: 'HTML, CSS, JavaScript',
+    url: 'https://haven-blush.vercel.app/',
+  },
+  {
+    id: 'deepfeel',
+    name: 'DeepFeel',
+    kind: 'Perfume store',
+    text: 'A fragrance shop that sells by mood. Pick woody, fresh or warm and it suggests a scent to match.',
+    built: 'HTML, CSS, JavaScript',
+    url: 'https://deep-feel.vercel.app/',
+  },
+  {
+    id: 'diyar',
+    name: 'Diyar',
+    kind: 'Furniture showroom',
+    text: 'An online showroom for solid timber furniture. Big photographs, quiet type, and a catalogue you can order from.',
+    built: 'React',
+    url: 'https://diyar-q4xh.vercel.app/',
+  },
+  {
+    id: 'masterclass',
+    name: 'Masterclass',
+    kind: 'Landing page',
+    text: 'A single page for WESSMAA’s LinkedIn course, with two clear choices: join now or download the e-book.',
+    built: 'HTML, CSS, JavaScript',
+    url: 'https://wessmaa-link.vercel.app/',
+  },
 ];
 
-let activeIndex = 0;
+/** Quick links above the pages, so nobody has to scroll through all of them. */
+export function renderIndex(list, container) {
+  list.innerHTML = projects.map((p) => `<li><button type="button">${p.name}</button></li>`).join('');
+  list.addEventListener('click', (e) => {
+    const li = e.target.closest('li');
+    if (!li) return;
+    const i = [...list.children].indexOf(li);
+    // Pages are sticky, so add up their heights instead of asking where they are now.
+    const above = [...container.children].slice(0, i).reduce((sum, s) => sum + s.offsetHeight, 0);
+    window.scrollTo({ top: container.getBoundingClientRect().top + window.scrollY + above });
+    container.children[i].querySelector('.btn').focus({ preventScroll: true });
+  });
+}
 
-function renderProjects(filterVal = 'all') {
-  const container = document.getElementById('projects-list');
-  if (!container) return;
-
-  const filtered = filterVal === 'all' 
-    ? projectsData 
-    : projectsData.filter(p => p.category === filterVal);
-
-  container.innerHTML = filtered.map((proj, idx) => `
-    <div class="project-wrapper ${proj.bgClass} reveal" id="project-${proj.id}">
-      <div class="project-fold ${proj.layout}">
-        
-        <!-- Large Mockup Screenshot Visual (Clickable Link to live website) -->
-        <a href="${proj.url}" target="_blank" rel="noopener noreferrer" class="project-visual-wrapper" data-proj-id="${proj.id}" aria-label="Visit ${proj.name} live website">
-          <div class="browser-mockup">
-            <div class="browser-header">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-              <div class="browser-address">${proj.url.replace('https://', '')}</div>
-            </div>
-            <div class="browser-screenshot-container">
-              <img src="${proj.screenshot}" alt="${proj.caption}" class="browser-screenshot" loading="lazy">
-              <div class="hover-overlay-hint">
-                <span class="overlay-badge">
-                  <i data-lucide="external-link" style="width: 14px; height: 14px;"></i> Visit Live Site ↗
-                </span>
-              </div>
-            </div>
-          </div>
-        </a>
-
-        <!-- Project Info -->
-        <div class="project-info">
-          <span class="project-num">${proj.number}</span>
-          <span class="project-tagline">${proj.tagline}</span>
-          <h3 class="project-title">${proj.name}</h3>
-          <p class="project-desc">${proj.description}</p>
-          
-          <div class="project-tech-tags">
-            ${proj.technologies.map(t => `<span class="tech-tag">${t}</span>`).join('')}
-          </div>
-
-          <div class="project-links">
-            <a href="${proj.url}" target="_blank" rel="noopener noreferrer" class="visit-link link-underline">
-              View Live <span class="arrow">↗</span>
-            </a>
-          </div>
+export function renderProjects(container) {
+  container.innerHTML = projects
+    .map(
+      (p) => `
+    <article class="sheet sheet--${p.id}" aria-labelledby="p-${p.id}">
+      <div class="sheet-page">
+        <div class="sheet-text">
+          <p class="sheet-kind">${p.kind}</p>
+          <h3 class="sheet-name" id="p-${p.id}">${p.name}</h3>
+          <p class="sheet-desc">${p.text}</p>
+          <p class="sheet-built">Built with ${p.built}</p>
+          <a class="btn btn--sheet" href="${p.url}" target="_blank" rel="noopener">Open ${p.name}</a>
         </div>
-
+        <a class="sheet-shots" href="${p.url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img class="shot-desktop" src="/projects/${p.id}/desktop.webp" width="1800" height="1125" alt="" loading="lazy" decoding="async">
+          <img class="shot-phone" src="/projects/${p.id}/phone.webp" width="585" height="1266" alt="" loading="lazy" decoding="async">
+        </a>
       </div>
-    </div>
-  `).join('');
-
-  // Re-run Lucide icons mapping inside the newly added DOM elements
-  if (typeof lucide !== 'undefined') {
-    lucide.createIcons();
-  }
-
-  // Hydrate scroll trigger observers
-  setTimeout(() => {
-    const revealElements = container.querySelectorAll('.reveal');
-    if (window.revealObserver) {
-      revealElements.forEach(el => window.revealObserver.observe(el));
-    } else {
-      revealElements.forEach(el => el.classList.add('active'));
-    }
-  }, 50);
-
-  bindLightboxEvents();
+    </article>`
+    )
+    .join('');
 }
-
-function bindLightboxEvents() {
-  const visualWrappers = document.querySelectorAll('.project-visual-wrapper');
-  visualWrappers.forEach(wrapper => {
-    wrapper.addEventListener('click', () => {
-      activeIndex = parseInt(wrapper.getAttribute('data-global-idx')) || 0;
-      openLightbox();
-    });
-  });
-}
-
-function openLightbox() {
-  const lightbox = document.getElementById('lightbox');
-  if (!lightbox) return;
-
-  updateLightboxContent();
-  lightbox.classList.add('active');
-  lightbox.setAttribute('aria-hidden', 'false');
-  document.body.style.overflow = 'hidden'; // Scroll lock
-}
-
-function closeLightbox() {
-  const lightbox = document.getElementById('lightbox');
-  if (!lightbox) return;
-
-  lightbox.classList.remove('active');
-  lightbox.setAttribute('aria-hidden', 'true');
-  document.body.style.overflow = ''; // Release lock
-}
-
-function updateLightboxContent() {
-  const lightboxImg = document.getElementById('lightbox-img');
-  const lightboxCaption = document.getElementById('lightbox-caption');
-  
-  if (!lightboxImg || !lightboxCaption) return;
-
-  const currentItem = projectsData[activeIndex];
-  lightboxImg.src = currentItem.screenshot;
-  lightboxImg.alt = currentItem.caption;
-  lightboxCaption.textContent = `${currentItem.name} — ${currentItem.tagline}`;
-}
-
-function navigateLightbox(direction) {
-  if (direction === 'next') {
-    activeIndex = (activeIndex + 1) % projectsData.length;
-  } else {
-    activeIndex = (activeIndex - 1 + projectsData.length) % projectsData.length;
-  }
-  updateLightboxContent();
-}
-
-// Initialization and triggers
-document.addEventListener('DOMContentLoaded', () => {
-  renderProjects('all');
-
-  // Filter handlers
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const filter = btn.getAttribute('data-filter');
-      renderProjects(filter);
-    });
-  });
-
-  // Lightbox Close/Prev/Next buttons
-  const closeBtn = document.getElementById('lightbox-close');
-  const prevBtn = document.getElementById('lightbox-prev');
-  const nextBtn = document.getElementById('lightbox-next');
-  const lightbox = document.getElementById('lightbox');
-
-  if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
-  if (prevBtn) prevBtn.addEventListener('click', () => navigateLightbox('prev'));
-  if (nextBtn) nextBtn.addEventListener('click', () => navigateLightbox('next'));
-  
-  if (lightbox) {
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
-    });
-  }
-
-  // Keyboard navigation
-  document.addEventListener('keydown', (e) => {
-    if (!lightbox || !lightbox.classList.contains('active')) return;
-    
-    if (e.key === 'Escape') {
-      closeLightbox();
-    } else if (e.key === 'ArrowRight') {
-      navigateLightbox('next');
-    } else if (e.key === 'ArrowLeft') {
-      navigateLightbox('prev');
-    }
-  });
-});

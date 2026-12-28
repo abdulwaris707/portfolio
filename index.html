@@ -2,1140 +2,148 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- SEO & Accessibility Headers -->
-  <title>Abdul Waris — Full-Stack Developer &amp; Software Engineer</title>
-  <meta name="description" content="Abdul Waris is a Full-Stack Developer &amp; Software Engineer building reliable web &amp; mobile software with React.js, Next.js, and React Native. Junior Developer @ WESSMAA.">
-  <meta name="keywords" content="Abdul Waris, Full-Stack Developer, Software Engineer, React.js, Next.js, React Native, Supabase, PostgreSQL, Web Developer, Portfolio, Pakistan">
-  
-  <!-- Open Graph / Facebook -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Abdul Waris, web and mobile app developer</title>
+  <meta name="description" content="Abdul Waris designs and builds web and mobile apps with React, Next.js and React Native. Based in Islamabad, open to freelance work.">
+  <meta name="theme-color" content="#0c0d12">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://abdulwaris.dev/">
-  <meta property="og:title" content="Abdul Waris — Full-Stack Developer &amp; Software Engineer">
-  <meta property="og:description" content="Full-stack developer who turns real business problems into reliable, easy-to-use software. Explore portfolio, client systems, and verified resume.">
-  <meta property="og:image" content="projects/lumora/hero.png">
-
-  <!-- Google Fonts - Plus Jakarta Sans Only -->
+  <meta property="og:title" content="Abdul Waris, web and mobile app developer">
+  <meta property="og:description" content="I design and build web and mobile apps with React, Next.js and React Native.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/animations.css">
-
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Sticky Navbar -->
-  <header class="header">
-    <div class="header-container">
-      <a href="#home" class="logo">
-        <span class="logo-bold">ABDUL WARIS</span>
-      </a>
-      
-      <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span class="menu-icon"></span>
-      </button>
+  <nav class="nav" aria-label="Sections">
+    <span class="nav-dot" aria-hidden="true"></span>
+    <a href="#work">Work</a>
+    <a href="#clients">Clients</a>
+    <a href="#experience">Career</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-      <nav class="nav-menu">
-        <a href="#home" class="nav-link">Home</a>
-        <a href="#works" class="nav-link">Work</a>
-        <a href="#uiux" class="nav-link">UI/UX</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#resume" class="nav-link">Resume</a>
-        <a href="#contact" class="nav-link">Contact</a>
-        <a href="#contact" class="nav-cta-btn">Let's Talk ↗</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-
-    <!-- Hero Fold -->
-    <section id="home" class="hero section-padding">
-      <div class="hero-container">
-        
-        <div class="hero-text-content">
-          <!-- Availability / Role Badge -->
-          <div class="availability-badge">
-            <span class="pulse-dot"></span>
-            <span>Junior Developer @ WESSMAA • Open to Opportunities</span>
-          </div>
-
-          <h1 class="hero-headline">
-            <span class="hero-greeting">Hi, I'm Abdul Waris.</span>
-            <span class="hero-title-main">Full-Stack Developer</span>
-            <span class="hero-title-sub">&amp; Software Engineer.</span>
-          </h1>
-
-          <div class="hero-roles-bar">
-            <span class="role-pill primary">React.js &amp; Next.js</span>
-            <span class="role-sep">•</span>
-            <span class="role-pill primary">React Native</span>
-            <span class="role-sep">•</span>
-            <span class="role-pill primary">Supabase &amp; SQL</span>
-            <span class="role-sep">•</span>
-            <span class="role-pill design">UI/UX Design</span>
-          </div>
-
-          <p class="hero-subtitle">
-            I turn real business problems into reliable, easy-to-use software. Currently building live web applications at <strong>WESSMAA</strong>, with proven client delivery building custom management systems from requirements to deployment.
-          </p>
-
-          <div class="hero-ctas">
-            <a href="#works" class="btn btn-primary">View Selected Work <span class="arrow">↓</span></a>
-            <a href="#resume" class="btn btn-secondary">Explore Resume <span class="arrow">→</span></a>
-          </div>
-
-          <div class="hero-meta-strip">
-            <div class="hero-meta-item">
-              <i data-lucide="map-pin"></i>
-              <span>Islamabad, Pakistan</span>
-            </div>
-            <div class="hero-meta-divider">|</div>
-            <div class="hero-meta-item">
-              <i data-lucide="graduation-cap"></i>
-              <span>BS Software Engineering (NUML)</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Engineering Profile Card Visual (Clean, uncrowded, zero AI-slop) -->
-        <div class="hero-visual">
-          <div class="hero-card-glow"></div>
-          
-          <div class="dev-profile-card">
-            <div class="dev-card-header">
-              <div class="dev-card-dots">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-              </div>
-              <div class="dev-card-status">
-                <span class="status-indicator"></span>
-                <span>Production Ready</span>
-              </div>
-            </div>
-
-            <div class="dev-card-body">
-              <!-- Current Station -->
-              <div class="dev-station-badge">
-                <div class="station-icon"><i data-lucide="briefcase"></i></div>
-                <div class="station-info">
-                  <span class="station-label">CURRENT ROLE</span>
-                  <span class="station-title">Junior Developer @ WESSMAA</span>
-                  <span class="station-desc">Live Web Apps • React.js &amp; Next.js</span>
-                </div>
-              </div>
-
-              <!-- Track Record / Client Systems -->
-              <div class="dev-track-record">
-                <span class="track-header">DELIVERED CLIENT SYSTEMS</span>
-                <div class="track-items">
-                  <div class="track-pill">
-                    <i data-lucide="store"></i>
-                    <div>
-                      <strong>Shop Management System</strong>
-                      <span>Inventory, Sales &amp; Udhar Ledger</span>
-                    </div>
-                  </div>
-                  <div class="track-pill">
-                    <i data-lucide="school"></i>
-                    <div>
-                      <strong>School Management System</strong>
-                      <span>Student, Staff &amp; Admin Records</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Tech Stack Tags -->
-              <div class="dev-stack-row">
-                <span class="stack-tag">React.js</span>
-                <span class="stack-tag">Next.js</span>
-                <span class="stack-tag">React Native</span>
-                <span class="stack-tag">PostgreSQL</span>
-                <span class="stack-tag">Supabase</span>
-                <span class="stack-tag">Figma</span>
-              </div>
-            </div>
-
-            <!-- Card Bottom Bar -->
-            <div class="dev-card-footer">
-              <div class="code-quote">
-                <i data-lucide="check-circle-2"></i>
-                <span>Clean, maintainable &amp; end-to-end solutions</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bar wrap">
+        <span>Abdul Waris</span>
+        <a href="/resume.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
+      <div class="hero-text wrap">
+        <h1 aria-label="I build web and mobile apps.">
+          <span aria-hidden="true"><span class="w" style="--i:0"><span>I</span></span> <span class="w" style="--i:1"><span>build</span></span> <span class="w" style="--i:2"><span><em>web</em></span></span> <span class="w" style="--i:3"><span>and</span></span> <span class="w" style="--i:4"><span><em>mobile</em></span></span> <span class="w" style="--i:5"><span>apps.</span></span></span>
+        </h1>
+        <p>I’m a full-stack developer in Islamabad. I design the screens, write the code and put it online.</p>
+        <div class="actions">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn btn--ghost" href="#contact">Start a project</a>
+        </div>
+      </div>
+      <div class="wall" aria-hidden="true"><div class="wall-inner"></div></div>
     </section>
 
-    <!-- Selected Projects Section -->
-    <section id="works" class="works section-padding">
-      <div class="works-container">
-        
-        <div class="section-header">
-          <div class="header-details">
-            <span class="section-tag-colored">SELECTED PROJECTS</span>
-            <h2 class="section-title">Selected Work</h2>
-            <p class="section-subtitle">Real websites and digital experiences I've designed and built.</p>
-          </div>
-
-          <!-- Category Filters -->
-          <div class="works-filter">
-            <button class="filter-btn active" data-filter="all">All</button>
-            <button class="filter-btn" data-filter="web">Web</button>
-            <button class="filter-btn" data-filter="e-commerce">E-Commerce</button>
-            <button class="filter-btn" data-filter="dashboard">Dashboard</button>
-            <button class="filter-btn" data-filter="real-estate">Real Estate</button>
-          </div>
-        </div>
-
-        <!-- Target Container for Dynamic Project Showcase -->
-        <div id="projects-list" class="projects-list">
-          <!-- Dynamic Project layouts rendered via js/projects.js -->
-        </div>
-
+    <section id="work" aria-labelledby="work-title">
+      <div class="work-head wrap">
+        <h2 id="work-title">Eleven projects. All live.</h2>
+        <p>Stores, dashboards, marketplaces and business tools. Pick one to jump to it, or keep scrolling.</p>
       </div>
+      <ul class="index wrap" id="project-index" aria-label="Jump to a project"></ul>
+      <div class="sheets" id="sheets"></div>
     </section>
 
-    <!-- UI/UX Design Section -->
-    <section id="uiux" class="uiux section-padding">
-      <div class="uiux-container">
-        
-        <div class="section-header center">
-          <span class="section-tag-colored">CREATIVE &amp; INTERFACE DESIGN</span>
-          <h2 class="section-title">UI/UX Design</h2>
-          <p class="section-subtitle">Designing clean, intuitive, and user-focused digital experiences.</p>
-          <p class="uiux-intro-desc">
-            I have hands-on experience designing user interfaces and digital experiences using Figma, with additional experience using Canva and Adobe tools. I focus on creating clean layouts, intuitive navigation, responsive interfaces, and user-friendly experiences before bringing designs to life with code.
-          </p>
+    <section class="clients wrap" id="clients">
+      <h2 class="clients-lead">A shop and a school trusted me with the software they run on. I took both from the first conversation to handover.</h2>
+
+      <article class="system system--shop">
+        <div class="system-text">
+          <h3>Shop management</h3>
+          <p>Stock, sales, billing and profit on one dashboard for a retail shop. It also tracks which customers still owe money.</p>
+          <p>Try the billing idea: tap an item and watch the total.</p>
         </div>
-
-        <!-- Design Tools Stack -->
-        <div class="uiux-tools-wrapper">
-          <h3 class="uiux-subheading">Design Toolkit</h3>
-          <div class="uiux-tools-grid">
-            
-            <!-- Tool 1: Figma (Primary) -->
-            <div class="uiux-tool-card primary-tool reveal">
-              <div class="tool-card-header">
-                <div class="tool-icon-wrap figma-bg">
-                  <svg viewBox="0 0 38 57" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M19 28.5C19 23.2533 23.2533 19 28.5 19C33.7467 19 38 23.2533 38 28.5C38 33.7467 33.7467 38 28.5 38C23.2533 38 19 33.7467 19 28.5Z" fill="#1ABCFE"/>
-                    <path d="M0 47.5C0 42.2533 4.25329 38 9.5 38H19V47.5C19 52.7467 14.7467 57 9.5 57C4.25329 57 0 52.7467 0 47.5Z" fill="#0ACF83"/>
-                    <path d="M19 0V19H28.5C33.7467 19 38 14.7467 38 9.5C38 4.25329 33.7467 0 28.5 0H19Z" fill="#FF7262"/>
-                    <path d="M0 9.5C0 14.7467 4.25329 19 9.5 19H19V0H9.5C4.25329 0 0 4.25329 0 9.5Z" fill="#F24E1E"/>
-                    <path d="M0 28.5C0 33.7467 4.25329 38 9.5 38H19V19H9.5C4.25329 19 0 23.2533 0 28.5Z" fill="#A259FF"/>
-                  </svg>
-                </div>
-                <div class="tool-title-group">
-                  <h4 class="tool-name">Figma</h4>
-                  <span class="tool-badge primary">Primary UI/UX Tool</span>
-                </div>
-              </div>
-              <p class="tool-desc">My primary software for user interface design, wireframing, component systems, and interactive prototypes.</p>
-              <div class="tool-caps-list">
-                <span class="tool-cap-tag">Wireframing</span>
-                <span class="tool-cap-tag">Prototyping</span>
-                <span class="tool-cap-tag">UI Design</span>
-                <span class="tool-cap-tag">Design Systems</span>
-                <span class="tool-cap-tag">Auto Layout</span>
-              </div>
-            </div>
-
-            <!-- Tool 2: Canva -->
-            <div class="uiux-tool-card reveal">
-              <div class="tool-card-header">
-                <div class="tool-icon-wrap canva-bg">
-                  <i data-lucide="layout-template"></i>
-                </div>
-                <div class="tool-title-group">
-                  <h4 class="tool-name">Canva</h4>
-                  <span class="tool-badge">Basic Experience</span>
-                </div>
-              </div>
-              <p class="tool-desc">Used for quick visual drafting, marketing media, brand presentation assets, and banners.</p>
-              <div class="tool-caps-list">
-                <span class="tool-cap-tag">Basic Visual Design</span>
-                <span class="tool-cap-tag">Social / Media Graphics</span>
-                <span class="tool-cap-tag">Presentation Assets</span>
-              </div>
-            </div>
-
-            <!-- Tool 3: Adobe -->
-            <div class="uiux-tool-card reveal">
-              <div class="tool-card-header">
-                <div class="tool-icon-wrap adobe-bg">
-                  <i data-lucide="pen-tool"></i>
-                </div>
-                <div class="tool-title-group">
-                  <h4 class="tool-name">Adobe Creative Tools</h4>
-                  <span class="tool-badge">Basic Experience</span>
-                </div>
-              </div>
-              <p class="tool-desc">Essential asset preparation, vector adjustments, color corrections, and export optimizations.</p>
-              <div class="tool-caps-list">
-                <span class="tool-cap-tag">Basic Design &amp; Editing</span>
-                <span class="tool-cap-tag">Visual Assets</span>
-                <span class="tool-cap-tag">Asset Optimization</span>
-              </div>
-            </div>
-
-          </div>
+        <div class="demo">
+          <p class="demo-label" id="goods-label">Add to bill</p>
+          <div class="goods" id="goods" role="group" aria-labelledby="goods-label"></div>
+          <ul class="bill" id="bill"></ul>
+          <p class="bill-total"><span>Total</span><output id="bill-total" for="goods">Rs 3,770</output></p>
+          <p class="demo-note">Demo with sample prices, not the client’s system.</p>
         </div>
+      </article>
 
-        <!-- UI/UX Process Flow -->
-        <div class="uiux-process-wrapper reveal">
-          <h3 class="uiux-subheading">My Design-to-Code Process</h3>
-          <div class="process-flow-track">
-            
-            <div class="process-step-item">
-              <div class="process-step-num">01</div>
-              <div class="process-step-content">
-                <h4 class="process-step-title">Research</h4>
-                <p class="process-step-desc">Understanding user needs, flows, and structural goals.</p>
-              </div>
-            </div>
-
-            <div class="process-arrow"><i data-lucide="arrow-right"></i></div>
-
-            <div class="process-step-item">
-              <div class="process-step-num">02</div>
-              <div class="process-step-content">
-                <h4 class="process-step-title">Wireframe</h4>
-                <p class="process-step-desc">Structuring information hierarchy and low-fidelity layouts.</p>
-              </div>
-            </div>
-
-            <div class="process-arrow"><i data-lucide="arrow-right"></i></div>
-
-            <div class="process-step-item">
-              <div class="process-step-num">03</div>
-              <div class="process-step-content">
-                <h4 class="process-step-title">UI Design</h4>
-                <p class="process-step-desc">Applying typography, color palette, and component systems.</p>
-              </div>
-            </div>
-
-            <div class="process-arrow"><i data-lucide="arrow-right"></i></div>
-
-            <div class="process-step-item">
-              <div class="process-step-num">04</div>
-              <div class="process-step-content">
-                <h4 class="process-step-title">Prototype</h4>
-                <p class="process-step-desc">Connecting interactive flows and responsive micro-interactions.</p>
-              </div>
-            </div>
-
-            <div class="process-arrow"><i data-lucide="arrow-right"></i></div>
-
-            <div class="process-step-item">
-              <div class="process-step-num">05</div>
-              <div class="process-step-content">
-                <h4 class="process-step-title">Development</h4>
-                <p class="process-step-desc">Translating Figma designs into pixel-perfect, accessible code.</p>
-              </div>
-            </div>
-
-          </div>
+      <article class="system system--school">
+        <div class="system-text">
+          <h3>School management</h3>
+          <p>Student records, staff details and daily admin in one place, with screens simple enough for staff who aren’t technical.</p>
+          <p>Try finding a student by name or class.</p>
         </div>
-
-        <!-- Selected UI/UX Work (Design Showcase Placeholders) -->
-        <div class="uiux-showcase-section">
-          <div class="showcase-header">
-            <div>
-              <h3 class="uiux-subheading" style="margin-bottom: 0.25rem;">Selected UI/UX Concepts</h3>
-              <p class="showcase-desc">High-fidelity interface prototypes and component explorations designed in Figma.</p>
-            </div>
-            <div class="figma-status-badge">
-              <span class="pulse-dot"></span>
-              <span>FIGMA PROTOTYPES</span>
-            </div>
-          </div>
-
-          <div class="uiux-showcase-grid">
-            
-            <!-- Showcase Card 1: Fintech Mobile App UI -->
-            <div class="design-card reveal">
-              <div class="design-preview-frame">
-                <div class="design-canvas-placeholder design-canvas-1">
-                  <!-- Canvas Vector Mockup Overlay -->
-                  <div class="canvas-mockup-inner">
-                    <div class="canvas-bar">
-                      <span class="canvas-pill"></span>
-                      <span class="canvas-circle"></span>
-                    </div>
-                    <div class="canvas-hero-box">
-                      <div class="canvas-stat-val">$24,850.00</div>
-                      <div class="canvas-stat-sub">Total Portfolio Balance</div>
-                    </div>
-                    <div class="canvas-row">
-                      <div class="canvas-item-icon"></div>
-                      <div class="canvas-item-lines">
-                        <div class="canvas-line-1"></div>
-                        <div class="canvas-line-2"></div>
-                      </div>
-                    </div>
-                    <div class="canvas-row">
-                      <div class="canvas-item-icon"></div>
-                      <div class="canvas-item-lines">
-                        <div class="canvas-line-1"></div>
-                        <div class="canvas-line-2"></div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="design-type-badge">Mobile App UI</div>
-                </div>
-              </div>
-              <div class="design-card-content">
-                <div class="design-meta-line">
-                  <span class="design-cat">Mobile App UI</span>
-                  <span class="design-tool">Figma</span>
-                </div>
-                <h4 class="design-title">Fintech Digital Wallet &amp; Transfers</h4>
-                <p class="design-summary">A clean mobile banking and portfolio tracking interface featuring quick send flows, asset breakdown analytics, and card management.</p>
-                <div class="design-tags">
-                  <span class="tech-tag">Auto Layout</span>
-                  <span class="tech-tag">Design System</span>
-                  <span class="tech-tag">Mobile UI</span>
-                  <span class="tech-tag">Prototyping</span>
-                </div>
-                <div class="design-action-row">
-                  <a href="#uiux" class="btn btn-secondary btn-small design-preview-trigger" onclick="event.preventDefault(); alert('Figma design preview placeholder. You can replace this with your Figma design link or screenshot anytime!');">
-                    View Design <span class="arrow">↗</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Showcase Card 2: SaaS Analytics Dashboard UI -->
-            <div class="design-card reveal">
-              <div class="design-preview-frame">
-                <div class="design-canvas-placeholder design-canvas-2">
-                  <!-- Canvas Vector Mockup Overlay -->
-                  <div class="canvas-mockup-inner">
-                    <div class="canvas-dash-header">
-                      <div class="canvas-circle"></div>
-                      <div class="canvas-dash-line"></div>
-                    </div>
-                    <div class="canvas-dash-grid">
-                      <div class="canvas-dash-metric">
-                        <div class="canvas-metric-val">+28.4%</div>
-                        <div class="canvas-metric-lbl">Monthly ARR</div>
-                      </div>
-                      <div class="canvas-dash-metric">
-                        <div class="canvas-metric-val">1,420</div>
-                        <div class="canvas-metric-lbl">Active Seats</div>
-                      </div>
-                    </div>
-                    <div class="canvas-chart-mock">
-                      <div class="canvas-chart-bar" style="height: 45%;"></div>
-                      <div class="canvas-chart-bar" style="height: 75%;"></div>
-                      <div class="canvas-chart-bar" style="height: 60%;"></div>
-                      <div class="canvas-chart-bar" style="height: 95%;"></div>
-                      <div class="canvas-chart-bar" style="height: 80%;"></div>
-                    </div>
-                  </div>
-                  <div class="design-type-badge">Dashboard Design</div>
-                </div>
-              </div>
-              <div class="design-card-content">
-                <div class="design-meta-line">
-                  <span class="design-cat">Dashboard Design</span>
-                  <span class="design-tool">Figma</span>
-                </div>
-                <h4 class="design-title">Enterprise Cloud Analytics Hub</h4>
-                <p class="design-summary">A high-density SaaS dashboard designed for data visualization, custom date range filtering, team permissions, and workspace toggles.</p>
-                <div class="design-tags">
-                  <span class="tech-tag">Components</span>
-                  <span class="tech-tag">Variants</span>
-                  <span class="tech-tag">Charts UI</span>
-                  <span class="tech-tag">Dark/Light</span>
-                </div>
-                <div class="design-action-row">
-                  <a href="#uiux" class="btn btn-secondary btn-small design-preview-trigger" onclick="event.preventDefault(); alert('Figma design preview placeholder. You can replace this with your Figma design link or screenshot anytime!');">
-                    View Design <span class="arrow">↗</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Showcase Card 3: E-Commerce Landing & Catalog UI -->
-            <div class="design-card reveal">
-              <div class="design-preview-frame">
-                <div class="design-canvas-placeholder design-canvas-3">
-                  <!-- Canvas Vector Mockup Overlay -->
-                  <div class="canvas-mockup-inner">
-                    <div class="canvas-hero-editorial">
-                      <div class="canvas-editorial-title">QUIET LUXURY ESSENTIALS</div>
-                      <div class="canvas-editorial-btn">SHOP COLLECTION</div>
-                    </div>
-                    <div class="canvas-products-row">
-                      <div class="canvas-prod-card"></div>
-                      <div class="canvas-prod-card"></div>
-                      <div class="canvas-prod-card"></div>
-                    </div>
-                  </div>
-                  <div class="design-type-badge">Landing Page</div>
-                </div>
-              </div>
-              <div class="design-card-content">
-                <div class="design-meta-line">
-                  <span class="design-cat">E-Commerce Web UI</span>
-                  <span class="design-tool">Figma</span>
-                </div>
-                <h4 class="design-title">Minimalist Goods &amp; Editorial Store</h4>
-                <p class="design-summary">A clean editorial shopping experience focused on serene product photography layout, intuitive category filters, and smooth checkout flow.</p>
-                <div class="design-tags">
-                  <span class="tech-tag">E-Commerce</span>
-                  <span class="tech-tag">User Flows</span>
-                  <span class="tech-tag">Typography</span>
-                  <span class="tech-tag">Wireframing</span>
-                </div>
-                <div class="design-action-row">
-                  <a href="#uiux" class="btn btn-secondary btn-small design-preview-trigger" onclick="event.preventDefault(); alert('Figma design preview placeholder. You can replace this with your Figma design link or screenshot anytime!');">
-                    View Design <span class="arrow">↗</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-          </div>
+        <div class="demo">
+          <label class="demo-label" for="pupil-search">Find a student</label>
+          <input class="search" id="pupil-search" type="search" placeholder="Name or class" autocomplete="off">
+          <ul class="pupils" id="pupils"></ul>
+          <p class="demo-note" id="pupil-count" role="status"></p>
         </div>
-
-      </div>
+      </article>
     </section>
 
-    <!-- About Me Section -->
-    <section id="about" class="about section-padding">
-      <div class="about-container">
-        
-        <div class="about-grid">
-          
-          <!-- Left Column: Heading & Quick Facts Card -->
-          <div class="about-heading-col reveal">
-            <span class="section-tag-colored">ABOUT ABDUL WARIS</span>
-            <h2 class="section-title">Engineering clean software with an eye for refined, intuitive design.</h2>
-            
-            <div class="about-profile-card">
-              <div class="about-fact-item">
-                <div class="fact-icon"><i data-lucide="graduation-cap"></i></div>
-                <div class="fact-content">
-                  <span class="fact-label">Education</span>
-                  <span class="fact-val">BS Software Engineering, NUML (2023–2027)</span>
-                </div>
-              </div>
-              <div class="about-fact-item">
-                <div class="fact-icon teal"><i data-lucide="briefcase"></i></div>
-                <div class="fact-content">
-                  <span class="fact-label">Current Role</span>
-                  <span class="fact-val">Junior Developer @ WESSMAA</span>
-                </div>
-              </div>
-              <div class="about-fact-item">
-                <div class="fact-icon blue"><i data-lucide="layers"></i></div>
-                <div class="fact-content">
-                  <span class="fact-label">Client Delivery</span>
-                  <span class="fact-val">Shop &amp; School Management Systems</span>
-                </div>
-              </div>
-              <div class="about-fact-item">
-                <div class="fact-icon amber"><i data-lucide="palette"></i></div>
-                <div class="fact-content">
-                  <span class="fact-label">Design &amp; UI</span>
-                  <span class="fact-val">Figma (Wireframing &amp; Prototyping)</span>
-                </div>
-              </div>
-              <div class="about-fact-item">
-                <div class="fact-icon"><i data-lucide="map-pin"></i></div>
-                <div class="fact-content">
-                  <span class="fact-label">Location</span>
-                  <span class="fact-val">Islamabad / Rawalpindi, Pakistan</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="about-metadata">
-              <span class="meta-tag">FULL-STACK WEB</span>
-              <span class="meta-tag">REACT &amp; NEXT.JS</span>
-              <span class="meta-tag">REACT NATIVE</span>
-              <span class="meta-tag">UI/UX DESIGN</span>
-            </div>
-          </div>
-          
-          <!-- Right Column: Narrative Pillars & Metrics -->
-          <div class="about-content-col reveal">
-            <p class="about-lead">
-              I am a Full-Stack Developer and Software Engineering student who turns real business problems into reliable, easy-to-use software.
-            </p>
-
-            <div class="about-pillars-grid">
-              
-              <div class="about-pillar-card">
-                <div class="pillar-header">
-                  <div class="pillar-icon"><i data-lucide="code-2"></i></div>
-                  <h4 class="pillar-title">Full-Stack Architecture &amp; Clean Code</h4>
-                </div>
-                <p class="pillar-desc">
-                  I build performant web and mobile applications using React.js, Next.js, and React Native with robust database backends (PostgreSQL, MySQL, Supabase). Backed by formal software engineering coursework at NUML, I prioritize maintainable structure over fragile shortcuts.
-                </p>
-              </div>
-
-              <div class="about-pillar-card">
-                <div class="pillar-header">
-                  <div class="pillar-icon teal"><i data-lucide="layout"></i></div>
-                  <h4 class="pillar-title">Intentional UI/UX &amp; Design Systems</h4>
-                </div>
-                <p class="pillar-desc">
-                  I believe solid products begin with intentional design. Using Figma, I design user flows, wireframes, component libraries, and interactive prototypes, solving UX and layout challenges before translating them into clean code.
-                </p>
-              </div>
-
-              <div class="about-pillar-card">
-                <div class="pillar-header">
-                  <div class="pillar-icon amber"><i data-lucide="zap"></i></div>
-                  <h4 class="pillar-title">Live Production &amp; Client Systems</h4>
-                </div>
-                <p class="pillar-desc">
-                  Currently contributing to live web applications at WESSMAA using React.js and Next.js, after shipping features at QA Sonic. Additionally delivered custom end-to-end management systems with inventory, udhar tracking, and administrative dashboards for real business clients.
-                </p>
-              </div>
-
-            </div>
-
-            <div class="about-metrics-strip">
-              <div class="metric-pill-box">
-                <div class="metric-pill-num">5+</div>
-                <div class="metric-pill-label">Live Web Projects</div>
-              </div>
-              <div class="metric-pill-box">
-                <div class="metric-pill-num">Figma → Code</div>
-                <div class="metric-pill-label">Pixel Precision</div>
-              </div>
-              <div class="metric-pill-box">
-                <div class="metric-pill-num">100%</div>
-                <div class="metric-pill-label">Responsive Standards</div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
+    <section class="exp" id="experience">
+      <h2 class="wrap">Where I’ve worked</h2>
+      <ol class="jobs">
+        <li class="job" style="--c:#ffcf3f">
+          <div><h3>WESSMAA</h3><p class="job-role">Junior developer</p></div>
+          <p>I build and maintain features on live web apps in React and Next.js, and help plan, test and ship them.</p>
+          <time>Sep 2026 – now</time>
+        </li>
+        <li class="job" style="--c:#86dfc1">
+          <div><h3>QA Sonic</h3><p class="job-role">Web and Android developer</p></div>
+          <p>I shipped features for live web and mobile apps in React, Next.js and React Native.</p>
+          <time>Oct 2025 – Mar 2026</time>
+        </li>
+        <li class="job" style="--c:#9fc6e8">
+          <div><h3>NUML</h3><p class="job-role">BS Software Engineering</p></div>
+          <p>National University of Modern Languages, Islamabad.</p>
+          <time>2023 – 2027</time>
+        </li>
+      </ol>
+      <div class="skills wrap">
+        <div><h3>Web and mobile</h3><p>React, Next.js, React Native, JavaScript</p></div>
+        <div><h3>Data</h3><p>PostgreSQL, MySQL, Supabase, REST APIs</p></div>
+        <div><h3>Design</h3><p>Figma, from wireframe to clickable prototype</p></div>
       </div>
     </section>
-
-    <!-- Toolkit (Skills) Section -->
-    <section id="skills" class="skills section-padding">
-      <div class="skills-container">
-        
-        <div class="section-header center">
-          <span class="section-tag-colored">MY TOOLKIT</span>
-          <h2 class="section-title">What I Build With</h2>
-          <p class="section-subtitle">Sourced from academic achievements and professional internship practices.</p>
-        </div>
-
-        <div class="skills-grid">
-          
-          <!-- Core Stack (Visual Prominence) -->
-          <div class="skills-core-box">
-            <h3 class="skills-heading">Core Web Development</h3>
-            
-            <div class="core-skill-card">
-              <div class="skill-icon-wrap html-color">
-                <i data-lucide="file-code"></i>
-              </div>
-              <div class="skill-details">
-                <h4 class="skill-title">HTML</h4>
-                <p class="skill-desc">Semantic page structures, DOM hierarchy configurations, SEO integrations, and strict accessible patterns.</p>
-              </div>
-            </div>
-
-            <div class="core-skill-card">
-              <div class="skill-icon-wrap css-color">
-                <i data-lucide="palette"></i>
-              </div>
-              <div class="skill-details">
-                <h4 class="skill-title">CSS</h4>
-                <p class="skill-desc">Responsive layouts, modern CSS grid structures, flexbox alignments, variable systems, and interactive animations.</p>
-              </div>
-            </div>
-
-            <div class="core-skill-card">
-              <div class="skill-icon-wrap js-color">
-                <i data-lucide="terminal"></i>
-              </div>
-              <div class="skill-details">
-                <h4 class="skill-title">JavaScript</h4>
-                <p class="skill-desc">Dynamic DOM manipulations, transaction algorithms, data mappings, modular architectures, and event cycles.</p>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Expanding Stack -->
-          <div class="skills-expanding-box">
-            <h3 class="skills-heading">Expanding My Stack</h3>
-            <p class="expanding-desc">Currently exploring, developing projects, and extending my engineering stack with:</p>
-            
-            <div class="expanding-tags-grid">
-              <div class="expanding-tag-card">
-                <i data-lucide="layers" class="tag-icon blue"></i>
-                <span>React.js</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="external-link" class="tag-icon teal"></i>
-                <span>Next.js</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="shield-check" class="tag-icon blue"></i>
-                <span>TypeScript</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="cpu" class="tag-icon amber"></i>
-                <span>Node.js</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="server" class="tag-icon teal"></i>
-                <span>Express.js</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="database" class="tag-icon blue"></i>
-                <span>PostgreSQL</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="database" class="tag-icon amber"></i>
-                <span>MySQL</span>
-              </div>
-              <div class="expanding-tag-card">
-                <i data-lucide="smartphone" class="tag-icon teal"></i>
-                <span>React Native</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Resume Section -->
-    <section id="resume" class="resume section-padding">
-      <div class="resume-container">
-        
-        <div class="section-header resume-header-split">
-          <div class="header-details">
-            <span class="section-tag-colored">CURRICULUM VITAE</span>
-            <h2 class="section-title">Resume &amp; Experience</h2>
-            <p class="section-subtitle">A verified record of my professional engineering experience, client systems, and technical capabilities.</p>
-          </div>
-          
-          <div class="resume-header-actions">
-            <a href="resume.pdf" download="Abdul_Waris_Resume.pdf" class="btn btn-primary">
-              <i data-lucide="download"></i> Download PDF
-            </a>
-            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              <i data-lucide="external-link"></i> Open Full PDF ↗
-            </a>
-          </div>
-        </div>
-
-        <!-- Visually Polished Executive Resume Sheet -->
-        <div class="resume-sheet">
-          
-          <!-- Sheet Header Bar -->
-          <div class="sheet-top-bar">
-            <div class="sheet-identity">
-              <h3 class="sheet-name">ABDUL WARIS</h3>
-              <p class="sheet-designation">Full-Stack Developer &amp; Software Engineer</p>
-            </div>
-            
-            <div class="sheet-contact-pills">
-              <a href="mailto:2003abdulwaris@gmail.com" class="sheet-contact-item">
-                <i data-lucide="mail"></i> 2003abdulwaris@gmail.com
-              </a>
-              <a href="tel:+923263104503" class="sheet-contact-item">
-                <i data-lucide="phone"></i> +92 326 3104503
-              </a>
-              <a href="https://linkedin.com/in/abdulwaris7" target="_blank" rel="noopener noreferrer" class="sheet-contact-item">
-                <i data-lucide="linkedin"></i> linkedin.com/in/abdulwaris7
-              </a>
-              <span class="sheet-contact-item">
-                <i data-lucide="map-pin"></i> Islamabad, Pakistan
-              </span>
-            </div>
-          </div>
-
-          <!-- Professional Summary Banner -->
-          <div class="sheet-summary-box">
-            <div class="summary-label">PROFESSIONAL SUMMARY</div>
-            <p class="summary-text">
-              Full-stack developer who turns real business problems into reliable, easy-to-use software. Delivered management systems for clients that streamline daily operations, and contribute to production applications within a professional engineering team. Takes projects end to end, from requirements to deployment, with a focus on clean, maintainable solutions.
-            </p>
-          </div>
-
-          <!-- Sheet Grid: Main Column (Experience & Client Projects) + Sidebar (Education, Skills, Languages) -->
-          <div class="sheet-grid">
-            
-            <!-- Left Main Column -->
-            <div class="sheet-main-col">
-              
-              <!-- Professional Experience Section -->
-              <div class="sheet-section">
-                <div class="sheet-section-title">
-                  <i data-lucide="briefcase"></i>
-                  <span>PROFESSIONAL EXPERIENCE</span>
-                </div>
-
-                <div class="sheet-timeline">
-                  <!-- Experience 1: WESSMAA -->
-                  <div class="timeline-entry">
-                    <div class="entry-header">
-                      <div class="entry-title-wrap">
-                        <h4 class="entry-title">WESSMAA</h4>
-                        <span class="entry-role">Junior Developer</span>
-                      </div>
-                      <div class="entry-meta">
-                        <span class="entry-badge current">Current Role</span>
-                        <span class="entry-dates">Sep 2026 – Present</span>
-                        <span class="entry-loc">Islamabad, Pakistan</span>
-                      </div>
-                    </div>
-                    <ul class="entry-bullets">
-                      <li>Build and maintain features for live web applications using <strong>React.js</strong> and <strong>Next.js</strong>.</li>
-                      <li>Collaborate with the engineering team on planning, debugging, testing, and deployment.</li>
-                      <li>Write clean, maintainable code that performs consistently across devices and browsers.</li>
-                    </ul>
-                    <div class="entry-tags">
-                      <span>React.js</span>
-                      <span>Next.js</span>
-                      <span>Feature Engineering</span>
-                      <span>Cross-Browser Compatibility</span>
-                    </div>
-                  </div>
-
-                  <!-- Experience 2: QA SONIC -->
-                  <div class="timeline-entry">
-                    <div class="entry-header">
-                      <div class="entry-title-wrap">
-                        <h4 class="entry-title">QA SONIC (SMC-PRIVATE) LIMITED</h4>
-                        <span class="entry-role">Web &amp; Android Developer</span>
-                      </div>
-                      <div class="entry-meta">
-                        <span class="entry-badge">Engineering Team</span>
-                        <span class="entry-dates">Oct 2025 – Mar 2026</span>
-                        <span class="entry-loc">Islamabad, Pakistan</span>
-                      </div>
-                    </div>
-                    <ul class="entry-bullets">
-                      <li>Shipped features for live web and mobile applications using <strong>React.js</strong>, <strong>Next.js</strong>, and <strong>React Native</strong>.</li>
-                      <li>Worked across the full development lifecycle alongside a professional engineering team.</li>
-                      <li>Recognized for strong technical, analytical, and collaborative skills.</li>
-                    </ul>
-                    <div class="entry-tags">
-                      <span>React.js</span>
-                      <span>Next.js</span>
-                      <span>React Native</span>
-                      <span>Full Lifecycle</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Client Projects Section -->
-              <div class="sheet-section">
-                <div class="sheet-section-title">
-                  <i data-lucide="folder-check"></i>
-                  <span>CLIENT PROJECTS &amp; PRODUCTION SYSTEMS</span>
-                </div>
-
-                <div class="sheet-timeline">
-                  <!-- Project 1: Shop Management -->
-                  <div class="timeline-entry">
-                    <div class="entry-header">
-                      <div class="entry-title-wrap">
-                        <h4 class="entry-title">SHOP MANAGEMENT WEB APPLICATION</h4>
-                        <span class="entry-role">Custom business management system built for a retail shop owner</span>
-                      </div>
-                      <div class="entry-meta">
-                        <span class="entry-badge freelance">Web Developer (Freelance)</span>
-                        <span class="entry-dates">Oct 2026 – Nov 2026</span>
-                        <span class="entry-loc">Pakistan</span>
-                      </div>
-                    </div>
-                    <ul class="entry-bullets">
-                      <li>Developed a full-stack web app that replaced manual record-keeping with one unified dashboard for inventory, sales, budget, savings, and profit tracking.</li>
-                      <li>Built a customer credit (<em>udhar</em>) module to track and follow up on outstanding customer balances.</li>
-                      <li>Implemented real-time product search and automated billing, removing manual calculation errors.</li>
-                    </ul>
-                    <div class="entry-tags">
-                      <span>Full-Stack Web App</span>
-                      <span>Inventory Tracking</span>
-                      <span>Udhar / Credit Module</span>
-                      <span>Automated Billing</span>
-                    </div>
-                  </div>
-
-                  <!-- Project 2: School Management -->
-                  <div class="timeline-entry">
-                    <div class="entry-header">
-                      <div class="entry-title-wrap">
-                        <h4 class="entry-title">SCHOOL MANAGEMENT SYSTEM</h4>
-                        <span class="entry-role">Custom web-based management system built for a school client</span>
-                      </div>
-                      <div class="entry-meta">
-                        <span class="entry-badge freelance">Web Developer (Freelance)</span>
-                        <span class="entry-dates">Oct 2026 – Nov 2026</span>
-                        <span class="entry-loc">Pakistan</span>
-                      </div>
-                    </div>
-                    <ul class="entry-bullets">
-                      <li>Developed a full-stack system to manage student records, staff details, and daily school administration.</li>
-                      <li>Built responsive, easy-to-use interfaces so non-technical school staff can manage records with ease.</li>
-                      <li>Handled the project end-to-end, from requirements gathering and design to development and successful client handover.</li>
-                    </ul>
-                    <div class="entry-tags">
-                      <span>Full-Stack System</span>
-                      <span>Student Records</span>
-                      <span>Staff Portal</span>
-                      <span>End-to-End Delivery</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Right Sidebar Column -->
-            <div class="sheet-side-col">
-              
-              <!-- Education Card -->
-              <div class="sheet-side-card">
-                <div class="sheet-section-title">
-                  <i data-lucide="graduation-cap"></i>
-                  <span>EDUCATION</span>
-                </div>
-                <div class="edu-block">
-                  <h4 class="edu-institution">NATIONAL UNIVERSITY OF MODERN LANGUAGES (NUML)</h4>
-                  <p class="edu-degree">Bachelor of Science in Software Engineering</p>
-                  <div class="edu-dates">
-                    <i data-lucide="calendar"></i> 2023 – 2027
-                  </div>
-                  <span class="edu-loc"><i data-lucide="map-pin"></i> Islamabad, Pakistan</span>
-                </div>
-              </div>
-
-              <!-- Technical Skills Matrix -->
-              <div class="sheet-side-card">
-                <div class="sheet-section-title">
-                  <i data-lucide="code-2"></i>
-                  <span>TECHNICAL SKILLS</span>
-                </div>
-                
-                <div class="skill-category-group">
-                  <span class="skill-group-name">Frontend &amp; Mobile</span>
-                  <div class="skill-pill-wrap">
-                    <span class="skill-pill-pro">React.js</span>
-                    <span class="skill-pill-pro">Next.js</span>
-                    <span class="skill-pill-pro">React Native (Expo)</span>
-                    <span class="skill-pill-pro">JavaScript (ES6+)</span>
-                    <span class="skill-pill-pro">HTML5 &amp; CSS3</span>
-                  </div>
-                </div>
-
-                <div class="skill-category-group">
-                  <span class="skill-group-name">Backend &amp; Databases</span>
-                  <div class="skill-pill-wrap">
-                    <span class="skill-pill-pro">Backend Development</span>
-                    <span class="skill-pill-pro">MySQL</span>
-                    <span class="skill-pill-pro">PostgreSQL</span>
-                    <span class="skill-pill-pro">Supabase</span>
-                    <span class="skill-pill-pro">REST APIs</span>
-                  </div>
-                </div>
-
-                <div class="skill-category-group">
-                  <span class="skill-group-name">Design &amp; Prototyping</span>
-                  <div class="skill-pill-wrap">
-                    <span class="skill-pill-pro">Figma</span>
-                    <span class="skill-pill-sub">Wireframing</span>
-                    <span class="skill-pill-sub">Prototyping</span>
-                    <span class="skill-pill-sub">Design Systems</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Languages -->
-              <div class="sheet-side-card">
-                <div class="sheet-section-title">
-                  <i data-lucide="languages"></i>
-                  <span>LANGUAGES</span>
-                </div>
-                <div class="languages-list">
-                  <div class="lang-row">
-                    <span class="lang-name">English</span>
-                    <span class="lang-level">Professional Working</span>
-                  </div>
-                  <div class="lang-row">
-                    <span class="lang-name">Urdu</span>
-                    <span class="lang-level">Native / Fluent</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Quick Verification Box -->
-              <div class="sheet-side-card highlight-card">
-                <div class="verif-header">
-                  <i data-lucide="shield-check"></i>
-                  <span>Official Document</span>
-                </div>
-                <p class="verif-desc">Verified qualifications &amp; experience of Abdul Waris. Open to software engineering roles &amp; client contracts.</p>
-                <a href="resume.pdf" download="Abdul_Waris_Resume.pdf" class="btn btn-primary btn-small w-100">
-                  <i data-lucide="download"></i> Download Resume PDF
-                </a>
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Contact & Form Section -->
-    <section id="contact" class="contact section-padding">
-      <div class="contact-container">
-        
-        <div class="contact-grid">
-          
-          <!-- Direct Links -->
-          <div class="contact-statement-panel">
-            <span class="section-tag-colored">GET IN TOUCH</span>
-            <h2 class="contact-headline">Let's build something great.</h2>
-            <p class="contact-subheadline">Have a project, idea, or opportunity? Get in touch and let's coordinate.</p>
-            
-            <div class="contact-channels">
-              <a href="mailto:2003abdulwaris@gmail.com" class="channel-card">
-                <div class="channel-icon-wrap email-bg">
-                  <i data-lucide="mail"></i>
-                </div>
-                <div class="channel-info">
-                  <span class="channel-label">Email Me</span>
-                  <span class="channel-value">2003abdulwaris@gmail.com</span>
-                </div>
-                <span class="channel-arrow">↗</span>
-              </a>
-
-              <a href="https://wa.me/923263104503?text=Hi%20Abdul%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20or%20opportunity." target="_blank" rel="noopener noreferrer" class="channel-card">
-                <div class="channel-icon-wrap whatsapp-bg">
-                  <i data-lucide="message-square"></i>
-                </div>
-                <div class="channel-info">
-                  <span class="channel-label">Chat on WhatsApp</span>
-                  <span class="channel-value">+92 326 3104503</span>
-                </div>
-                <span class="channel-arrow">↗</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Validated Form -->
-          <div class="contact-form-panel">
-            <form id="contact-form" class="editorial-form" novalidate>
-              <h3 class="form-title">Send a Message</h3>
-              
-              <div class="form-row">
-                <div class="form-item">
-                  <label for="form-name" class="item-label">Your Name</label>
-                  <input type="text" id="form-name" class="item-input" placeholder="Name" required>
-                  <span class="item-error" id="name-error">Please fill in your name.</span>
-                </div>
-                <div class="form-item">
-                  <label for="form-email" class="item-label">Your Email</label>
-                  <input type="email" id="form-email" class="item-input" placeholder="email@example.com" required>
-                  <span class="item-error" id="email-error">Enter a valid email address.</span>
-                </div>
-              </div>
-
-              <div class="form-item full-width">
-                <label for="form-subject" class="item-label">Subject</label>
-                <input type="text" id="form-subject" class="item-input" placeholder="Inquiry Subject" required>
-                <span class="item-error" id="subject-error">Please enter a subject.</span>
-              </div>
-
-              <div class="form-item full-width">
-                <label for="form-message" class="item-label">Message</label>
-                <textarea id="form-message" class="item-input item-textarea" rows="4" placeholder="How can I help you build?" required></textarea>
-                <span class="item-error" id="message-error">Message must be at least 10 characters.</span>
-              </div>
-
-              <div id="form-feedback-overlay" class="form-feedback-overlay"></div>
-
-              <button type="submit" class="btn btn-primary submit-btn">
-                Send Message <span class="arrow">↗</span>
-              </button>
-            </form>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
   </main>
 
-  <!-- Interactive Lightbox Image Viewer Overlay -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot lightbox">
-    <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
-    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10216;</button>
-    <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="Enlarged project screenshot">
-      <div id="lightbox-caption" class="lightbox-caption"></div>
-    </div>
-    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Image">&#10217;</button>
-  </div>
-
-  <!-- Tech Footer -->
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-upper">
-        <div class="footer-brand-info">
-          <span class="footer-name">ABDUL WARIS</span>
-          <span class="footer-subtitle">Software Engineer &amp; Web Developer • UI/UX Design Skills</span>
-        </div>
-        <div class="footer-navigation">
-          <a href="#home" class="foot-link">Home</a>
-          <a href="#works" class="foot-link">Work</a>
-          <a href="#uiux" class="foot-link">UI/UX</a>
-          <a href="#about" class="foot-link">About</a>
-          <a href="#skills" class="foot-link">Skills</a>
-          <a href="#resume" class="foot-link">Resume</a>
-          <a href="#contact" class="foot-link">Contact</a>
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>Let’s build yours.</h2>
+      <div class="contact-grid">
+        <form id="contact-form" novalidate>
+          <label for="message">What do you need?</label>
+          <textarea id="message" rows="5" placeholder="I need a website for…"></textarea>
+          <div class="actions">
+            <button class="btn" type="submit" value="whatsapp">Send on WhatsApp</button>
+            <button class="btn btn--ghost" type="submit" value="email">Send by email</button>
+          </div>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+        <div>
+          <ul class="ways">
+            <li><a href="mailto:2003abdulwaris@gmail.com"><span>Email</span>2003abdulwaris@gmail.com</a></li>
+            <li><a href="tel:+923263104503"><span>Phone</span>+92 326 3104503</a></li>
+            <li><a href="https://linkedin.com/in/abdulwaris7" target="_blank" rel="noopener"><span>LinkedIn</span>abdulwaris7</a></li>
+            <li><a href="https://github.com/abdulwaris707" target="_blank" rel="noopener"><span>GitHub</span>abdulwaris707</a></li>
+          </ul>
+          <button class="copy" id="copy-email" type="button">Copy email address</button>
         </div>
       </div>
-      
-      <div class="footer-lower">
-        <span class="footer-copy">&copy; 2026 Abdul Waris. All rights reserved.</span>
-        <a href="#home" class="footer-top-btn">Back to Top <span class="arrow">↑</span></a>
-      </div>
+      <p class="end">© 2026 Abdul Waris, Islamabad</p>
     </div>
   </footer>
 
-  <!-- Core JavaScript Modules -->
-  <script type="module" src="js/projects.js"></script>
-  <script type="module" src="js/contact.js"></script>
-  <script type="module" src="js/main.js"></script>
-
+  <script type="module" src="/js/main.js"></script>
 </body>
 </html>

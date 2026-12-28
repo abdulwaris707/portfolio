@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://portfolio-ruddy-beta-89.vercel.app/sitemap.xml

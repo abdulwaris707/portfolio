@@ -1,127 +1,128 @@
-/**
- * Rebuilt Header, Menu & Scroll Intersection Observers
- * Abdul Waris — UI/UX Coordinator
- */
+import { projects, renderIndex, renderProjects } from './projects.js';
+import { initContact } from './contact.js';
+import { initBill, initSearch } from './demos.js';
 
-document.addEventListener('DOMContentLoaded', () => {
-  
-  // 1. Initialize Lucide Icons
-  if (typeof lucide !== 'undefined') {
-    lucide.createIcons();
+const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (n, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, n));
+const $ = (s) => document.querySelector(s);
+
+/* The wall behind the headline, made from the same project screenshots. */
+function initWall() {
+  const col = (order, kind) => {
+    const imgs = order
+      .map((id) => `<img src="/projects/${id}/${kind}-small.webp" alt="" ${kind === 'phone' ? 'width="360" height="779"' : 'width="800" height="500"'} decoding="async">`)
+      .join('');
+    return `<div class="wall-col ${kind === 'phone' ? 'wall-col--phones' : ''}">${imgs.repeat(4)}</div>`; // four sets: one can scroll away and the rest still fill the wall
+  };
+  const inner = $('.wall-inner');
+  inner.innerHTML = 
+    col(['haven', 'dukaan', 'lumora', 'wessmaacrm', 'velora', 'masterclass'], 'desktop') +
+    col(['diyar', 'worklink', 'nexora', 'deepfeel', 'brightstar', 'haven'], 'phone') +
+    col(['deepfeel', 'nexora', 'worklink', 'diyar', 'brightstar'], 'desktop');
+  // Show the wall once its pictures are ready, so it never appears with holes in it.
+  const ready = Promise.allSettled([...inner.querySelectorAll('img')].map((i) => i.decode()));
+  Promise.race([ready, new Promise((r) => setTimeout(r, 4000))]).then(() => $('.wall').classList.add('is-ready'));
+  if (calm) return;
+
+  const hero = $('.hero');
+  const at = { x: 0, y: 0 };
+  const to = { x: 0, y: 0 };
+  let raf = 0;
+  const ease = () => {
+    at.x += (to.x - at.x) * 0.07;
+    at.y += (to.y - at.y) * 0.07;
+    inner.style.setProperty('--mx', at.x.toFixed(3));
+    inner.style.setProperty('--my', at.y.toFixed(3));
+    raf = Math.abs(to.x - at.x) + Math.abs(to.y - at.y) > 0.004 ? requestAnimationFrame(ease) : 0;
+  };
+  hero.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    to.x = (e.clientX / innerWidth) * 2 - 1;
+    to.y = (e.clientY / innerHeight) * 2 - 1;
+    raf ||= requestAnimationFrame(ease);
+  });
+  new IntersectionObserver(([e]) => {
+    inner.querySelectorAll('.wall-col').forEach((c) => (c.style.animationPlayState = e.isIntersecting ? '' : 'paused'));
+  }).observe(hero);
+}
+
+function splitWords(el) {
+  el.innerHTML = el.textContent.trim().split(/\s+/).map((w) => `<span class="w">${w}</span>`).join(' ');
+  return [...el.children];
+}
+
+function initScroll() {
+  const sheets = [...document.querySelectorAll('.sheet')];
+  const pages = sheets.map((s) => s.querySelector('.sheet-page'));
+  const systems = [...document.querySelectorAll('.system')];
+  const lead = $('.clients-lead');
+  const words = splitWords(lead);
+  const contact = $('.contact');
+  const closing = $('.contact h2');
+  const nav = $('.nav');
+  const dot = $('.nav-dot');
+  const links = [...nav.querySelectorAll('a')];
+  const targets = links.map((a) => $(a.hash));
+  let current = null;
+  let queued = false;
+
+  function mark(i) {
+    current = i;
+    links.forEach((a, k) => (k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    dot.style.width = i < 0 ? '0px' : `${links[i].offsetWidth}px`;
+    if (i >= 0) dot.style.transform = `translateX(${links[i].offsetLeft}px)`;
   }
 
-  // 2. Compact Header Scroll Class Toggle
-  const header = document.querySelector('.header');
-  const scrollTracker = () => {
-    if (window.scrollY > 50) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
+  function update(force) {
+    queued = false;
+    const vh = innerHeight;
+    if (!calm) {
+      const tops = sheets.map((s) => s.getBoundingClientRect().top);
+      const boxes = systems.map((s) => s.offsetTop + s.offsetParent.getBoundingClientRect().top);
+      const l = lead.getBoundingClientRect();
+      const c = contact.getBoundingClientRect().top;
+      pages.forEach((page, i) => {
+        page.style.setProperty('--enter', clamp(1 - tops[i] / vh).toFixed(4));
+        page.style.setProperty('--leave', (i < sheets.length - 1 ? clamp(1 - tops[i + 1] / vh) : 0).toFixed(4));
+      });
+      systems.forEach((s, i) => s.style.setProperty('--p', clamp((vh - boxes[i]) / (vh * 0.75)).toFixed(4)));
+      const lit = clamp((vh * 0.85 - l.top) / (l.height + vh * 0.25)) * words.length;
+      words.forEach((w, i) => w.classList.toggle('on', i < lit));
+      closing.style.setProperty('--w', (62 + 24 * clamp((vh - c) / (vh * 0.8))).toFixed(1));
+    }
+    let i = -1;
+    targets.forEach((t, k) => t.getBoundingClientRect().top < vh * 0.5 && (i = k));
+    if (vh + scrollY >= document.documentElement.scrollHeight - 4) i = targets.length - 1;
+    if (i !== current || force === true) mark(i);
+  }
+  const queue = () => {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(update);
     }
   };
-  window.addEventListener('scroll', scrollTracker);
-  scrollTracker(); // Initial run
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', () => update(true));
+  document.fonts.ready.then(() => update(true));
+  update(true);
 
-  // 3. Full-Screen Drawer Menu Panel for Mobile
-  const navToggle = document.querySelector('.mobile-nav-toggle');
-  const navMenu = document.querySelector('.nav-menu');
-  const menuLinks = document.querySelectorAll('.nav-menu a'); // Selects all link anchors including the CTA
-
-  if (navToggle && navMenu) {
-    const toggleMenu = (open) => {
-      const isOpen = open !== undefined ? open : !navMenu.classList.contains('active');
-      navMenu.classList.toggle('active', isOpen);
-      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      
-      // Lock background scrolling when menu drawer is active
-      document.body.style.overflow = isOpen ? 'hidden' : '';
-    };
-
-    navToggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      toggleMenu();
-    });
-
-    // Dismiss panel on clicking links or CTA button
-    menuLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        toggleMenu(false);
-      });
-    });
-
-    // Dismiss panel on clicking outside the drawer region
-    document.addEventListener('click', (e) => {
-      if (navMenu.classList.contains('active') && !navMenu.contains(e.target) && !navToggle.contains(e.target)) {
-        toggleMenu(false);
-      }
-    });
-
-    // Dismiss panel on Escape key
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && navMenu.classList.contains('active')) {
-        toggleMenu(false);
-      }
-    });
-  }
-
-  // 4. Active Navigation Highlighting on Scroll (Intersection Observer)
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-link');
-  const activeNavObserver = () => {
-    if (sections.length === 0) return;
-
-    const observerOptions = {
-      root: null,
-      threshold: 0.25, // Active when at least 25% is visible
-      rootMargin: '-80px 0px -20% 0px' // Offset header height
-    };
-
-    const observerCallback = (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const sectionId = entry.target.getAttribute('id');
-          const correspondingLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
-          
-          if (correspondingLink) {
-            navLinks.forEach(l => l.classList.remove('active'));
-            correspondingLink.classList.add('active');
-          }
+  const io = new IntersectionObserver(
+    (items) =>
+      items.forEach((it) => {
+        if (it.isIntersecting) {
+          it.target.classList.add('is-in');
+          io.unobserve(it.target);
         }
-      });
-    };
+      }),
+    { rootMargin: '0px 0px -10% 0px' }
+  );
+  document.querySelectorAll('.job').forEach((n) => io.observe(n));
+}
 
-    const observer = new IntersectionObserver(observerCallback, observerOptions);
-    sections.forEach(s => observer.observe(s));
-  };
-  
-  activeNavObserver();
-
-  // 5. Scroll Reveals Intersection Observer
-  const revealElements = document.querySelectorAll('.reveal');
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  if (revealElements.length > 0 && !prefersReduced) {
-    const revealObserverOptions = {
-      root: null,
-      threshold: 0.1,
-      rootMargin: '0px 0px -80px 0px'
-    };
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('active');
-          observer.unobserve(entry.target); // Trigger only once
-        }
-      });
-    }, revealObserverOptions);
-
-    revealElements.forEach(el => revealObserver.observe(el));
-    
-    // Make reveal observer globally accessible for dynamically rendered elements
-    window.revealObserver = revealObserver;
-  } else if (prefersReduced) {
-    // Instantly activate reveals if user prefers reduced motion
-    revealElements.forEach(el => el.classList.add('active'));
-  }
-});
+renderProjects($('#sheets'));
+renderIndex($('#project-index'), $('#sheets'));
+initWall();
+initBill();
+initSearch();
+initContact();
+initScroll();
