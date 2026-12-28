@@ -1,4 +1,5 @@
 import { projects, renderIndex, renderProjects } from './projects.js';
+import { initSkills } from './skills.js';
 import { initContact } from './contact.js';
 import { initBill, initSearch } from './demos.js';
 
@@ -120,7 +121,8 @@ function initScroll() {
 }
 
 renderProjects($('#sheets'));
-renderIndex($('#project-index'), $('#sheets'));
+renderIndex($('#project-index'));
+initSkills();
 
 // Load every project picture just before the section arrives, so jumping to one never shows an empty frame.
 new IntersectionObserver(

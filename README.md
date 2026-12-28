@@ -14,6 +14,7 @@ Use `npm run dev` rather than opening `index.html` directly; the scripts and ima
 |---|---|
 | Text, jobs, contact details | `index.html` |
 | Shop and school demos | `js/demos.js` |
+| Skills and where they were used | `js/skills.js` |
 | Projects | `js/projects.js`, with `desktop.webp` (1440x900) and `phone.webp` (390x844), plus `desktop-small.webp` (800px wide) and `phone-small.webp` (360px wide) for the opening wall, in `public/projects/<id>/` |
 | WhatsApp number and email used by the form | top of `js/contact.js` |
 | Résumé | `public/resume.pdf` |

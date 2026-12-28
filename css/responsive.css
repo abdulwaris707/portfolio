@@ -12,7 +12,17 @@
   .work-head, .system, .contact-grid, .job { grid-template-columns: minmax(0, 1fr); }
   .system--school .demo { order: 0; }
   .job time { grid-row: 1; text-align: left; color: var(--grey); }
-  .skills { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  /* The proof card stays in view on top while the skills scroll under it */
+  .skills { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+  .proof { order: -1; top: 0.75rem; z-index: 2; min-height: 0; padding: 1rem 1.1rem 1.1rem; border-radius: 22px; box-shadow: 0 0 0 0.75rem var(--ink); }
+  .proof-shots { min-height: 11rem; flex: none; }
+  .proof-shots img { border-radius: 7px; }
+  .proof-text { min-height: 6.2rem; }
+  .proof-note { font-size: 1.0625rem; min-height: 2.6em; }
+  .proof-links { margin-top: 0.6rem; min-height: 2.75rem; }
+  .proof-links span { display: none; }
+  .proof-links { gap: 0.4rem; }
+  .proof-links button { padding: 0 0.8rem; font-size: 0.875rem; }
 
   .sheet-page { padding: 1.5rem var(--margin) 5.75rem; grid-template-columns: minmax(0, 1fr); align-content: center; gap: 1.5rem; }
   .sheet-name { margin-bottom: 0.75rem; }
@@ -32,6 +42,7 @@
 @media (max-height: 600px) {
   .sheet { position: relative; height: auto; min-height: 0; }
   .sheet-page { padding-top: 3rem; padding-bottom: 5rem; }
+  .proof { position: static; }
 }
 @media (max-height: 600px) and (min-width: 601px) {
   .hero h1 { font-size: clamp(3rem, 8vw, 6rem); }

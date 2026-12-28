@@ -25,7 +25,7 @@
     <span class="nav-dot" aria-hidden="true"></span>
     <a href="#work">Work</a>
     <a href="#clients">Clients</a>
-    <a href="#experience">Career</a>
+    <a href="#experience">Skills</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -91,29 +91,41 @@
     </section>
 
     <section class="exp" id="experience">
-      <h2 class="wrap">Where I’ve worked</h2>
+      <div class="skills-head wrap">
+        <h2>What I can do</h2>
+        <p>Pick a skill to see the real projects where I used it.</p>
+      </div>
+      <div class="skills wrap">
+        <div class="skill-groups" id="skill-groups"></div>
+        <div class="proof" id="skill-card" aria-live="polite">
+          <div class="proof-shots" aria-hidden="true"></div>
+          <div class="proof-text"></div>
+        </div>
+      </div>
+
+      <h2 class="wrap jobs-title">Where I’ve done it</h2>
       <ol class="jobs">
         <li class="job" style="--c:#ffcf3f">
           <div><h3>WESSMAA</h3><p class="job-role">Junior developer</p></div>
-          <p>I build and maintain features on live web apps in React and Next.js, and help plan, test and ship them.</p>
+          <div><p>I build and maintain features on live web apps, and help plan, test and ship them.</p><p class="job-skills">React, Next.js</p></div>
           <time>Sep 2026 – now</time>
+        </li>
+        <li class="job" style="--c:#ff9a76">
+          <div><h3>Freelance</h3><p class="job-role">Web developer</p></div>
+          <div><p>A shop management system and a school management system, each from the first conversation to handover.</p><p class="job-skills">Full-stack, UI design, client handover</p></div>
+          <time>Oct – Nov 2026</time>
         </li>
         <li class="job" style="--c:#86dfc1">
           <div><h3>QA Sonic</h3><p class="job-role">Web and Android developer</p></div>
-          <p>I shipped features for live web and mobile apps in React, Next.js and React Native.</p>
+          <div><p>I shipped features for live web and mobile apps with a professional engineering team.</p><p class="job-skills">React, Next.js, React Native</p></div>
           <time>Oct 2025 – Mar 2026</time>
         </li>
         <li class="job" style="--c:#9fc6e8">
           <div><h3>NUML</h3><p class="job-role">BS Software Engineering</p></div>
-          <p>National University of Modern Languages, Islamabad.</p>
+          <div><p>National University of Modern Languages, Islamabad.</p></div>
           <time>2023 – 2027</time>
         </li>
       </ol>
-      <div class="skills wrap">
-        <div><h3>Web and mobile</h3><p>React, Next.js, React Native, JavaScript</p></div>
-        <div><h3>Data</h3><p>PostgreSQL, MySQL, Supabase, REST APIs</p></div>
-        <div><h3>Design</h3><p>Figma, from wireframe to clickable prototype</p></div>
-      </div>
     </section>
   </main>
 

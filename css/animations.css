@@ -35,6 +35,11 @@
   .bill li, .pupils li { animation: pop 0.45s var(--out); }
   @keyframes pop { from { opacity: 0; transform: translateY(0.75rem); } }
 
+  /* Skills: the chosen skill's projects are dealt out like cards */
+  .proof-shots img { animation: deal 0.7s calc(var(--i) * 70ms) var(--out) both; }
+  @keyframes deal { from { opacity: 0; transform: translate(40%, 60%) rotate(14deg); } }
+  .proof-word { animation: pop 0.6s var(--out); }
+
   .js .job > * { opacity: 0; transform: translateY(2.5rem); }
   .js .job.is-in > * { opacity: 1; transform: none; transition: opacity 0.6s, transform 0.9s var(--out); }
   .js .job.is-in > :nth-child(2) { transition-delay: 0.08s; }

@@ -1,14 +1,22 @@
 /**
- * Selected work. To add a project, add an entry here and put
+ * Selected work, strongest first. To add a project, add an entry here and put
  * desktop.webp (1440x900) and phone.webp (390x844) in public/projects/<id>/.
  */
 export const projects = [
+  {
+    id: 'wessmaa',
+    name: 'WESSMAA',
+    kind: 'Agency website',
+    text: 'The full site for a digital agency: services, fixed-price packages, case studies you can filter by industry, and an instant quote form.',
+    built: 'Next.js',
+    url: 'https://wessmaa.com/',
+  },
   {
     id: 'dukaan',
     name: 'Dukaan Manager',
     kind: 'Shop billing and stock',
     text: 'Billing, stock, customer credit and expenses for a small shop. It works offline, so the counter keeps moving when the internet doesn’t.',
-    built: 'React',
+    built: 'React, Tailwind CSS',
     url: 'https://dukaan-manager-one.vercel.app/',
   },
   {
@@ -20,43 +28,19 @@ export const projects = [
     url: 'https://nexora-wariz777.vercel.app/',
   },
   {
-    id: 'brightstar',
-    name: 'Bright Star',
-    kind: 'School portal',
-    text: 'One portal for the office, teachers, students and parents. Attendance, marks, timetables, fee invoices and payroll all live here.',
-    built: 'Next.js',
-    url: 'https://bright-star-school-portal.vercel.app/',
-  },
-  {
-    id: 'lumora',
-    name: 'Lumora',
-    kind: 'Fashion store',
-    text: 'A clothing shop with the parts shoppers notice when they are missing: product search, a wishlist, and a bag that stays out of the way until it is needed.',
-    built: 'HTML, CSS, JavaScript',
-    url: 'https://lumora-tau-flax.vercel.app/',
-  },
-  {
-    id: 'wessmaa',
-    name: 'WESSMAA',
-    kind: 'Agency website',
-    text: 'The full site for a digital agency: services, fixed-price packages, case studies you can filter by industry, and an instant quote form.',
-    built: 'Next.js',
-    url: 'https://wessmaa.com/',
-  },
-  {
-    id: 'velora',
-    name: 'Velora',
-    kind: 'Personal finance',
-    text: 'A money tracker that starts from rupees, not dollars. Log a transaction, set a budget or a savings goal, and see where the month went.',
-    built: 'JavaScript, Chart.js',
-    url: 'https://velora-wariz777.vercel.app/',
+    id: 'diyar',
+    name: 'Diyar',
+    kind: 'Furniture showroom',
+    text: 'An online showroom for solid timber furniture. Big photographs, quiet type, and a catalogue you can order from.',
+    built: 'React, TypeScript, Node.js',
+    url: 'https://diyar-q4xh.vercel.app/',
   },
   {
     id: 'worklink',
     name: 'WorkLink',
     kind: 'Service marketplace',
     text: 'Find an electrician, cleaner or tutor, compare prices and reviews, book a time and chat before they arrive.',
-    built: 'Next.js',
+    built: 'Next.js, TypeScript, PostgreSQL',
     url: 'https://work-link-xi.vercel.app/',
   },
   {
@@ -68,6 +52,30 @@ export const projects = [
     url: 'https://haven-blush.vercel.app/',
   },
   {
+    id: 'brightstar',
+    name: 'Bright Star',
+    kind: 'School portal',
+    text: 'One portal for the office, teachers, students and parents. Attendance, marks, timetables, fee invoices and payroll all live here.',
+    built: 'Next.js',
+    url: 'https://bright-star-school-portal.vercel.app/',
+  },
+  {
+    id: 'velora',
+    name: 'Velora',
+    kind: 'Personal finance',
+    text: 'A money tracker that starts from rupees, not dollars. Log a transaction, set a budget or a savings goal, and see where the month went.',
+    built: 'JavaScript, Chart.js',
+    url: 'https://velora-wariz777.vercel.app/',
+  },
+  {
+    id: 'lumora',
+    name: 'Lumora',
+    kind: 'Fashion store',
+    text: 'A clothing shop with the parts shoppers notice when they are missing: product search, a wishlist, and a bag that stays out of the way until it is needed.',
+    built: 'HTML, CSS, JavaScript',
+    url: 'https://lumora-tau-flax.vercel.app/',
+  },
+  {
     id: 'deepfeel',
     name: 'DeepFeel',
     kind: 'Perfume store',
@@ -75,28 +83,21 @@ export const projects = [
     built: 'HTML, CSS, JavaScript',
     url: 'https://deep-feel.vercel.app/',
   },
-  {
-    id: 'diyar',
-    name: 'Diyar',
-    kind: 'Furniture showroom',
-    text: 'An online showroom for solid timber furniture. Big photographs, quiet type, and a catalogue you can order from.',
-    built: 'React',
-    url: 'https://diyar-q4xh.vercel.app/',
-  },
 ];
 
+/** Scroll to one project. Pages are sticky, so add up heights instead of asking where they are now. */
+export function jumpTo(id) {
+  const container = document.getElementById('sheets');
+  const i = projects.findIndex((p) => p.id === id);
+  const above = [...container.children].slice(0, i).reduce((sum, s) => sum + s.offsetHeight, 0);
+  window.scrollTo({ top: container.getBoundingClientRect().top + window.scrollY + above });
+  container.children[i].querySelector('.btn').focus({ preventScroll: true });
+}
+
 /** Quick links above the pages, so nobody has to scroll through all of them. */
-export function renderIndex(list, container) {
-  list.innerHTML = projects.map((p) => `<li><button type="button">${p.name}</button></li>`).join('');
-  list.addEventListener('click', (e) => {
-    const li = e.target.closest('li');
-    if (!li) return;
-    const i = [...list.children].indexOf(li);
-    // Pages are sticky, so add up their heights instead of asking where they are now.
-    const above = [...container.children].slice(0, i).reduce((sum, s) => sum + s.offsetHeight, 0);
-    window.scrollTo({ top: container.getBoundingClientRect().top + window.scrollY + above });
-    container.children[i].querySelector('.btn').focus({ preventScroll: true });
-  });
+export function renderIndex(list) {
+  list.innerHTML = projects.map((p) => `<li><button type="button" data-id="${p.id}">${p.name}</button></li>`).join('');
+  list.addEventListener('click', (e) => e.target.dataset.id && jumpTo(e.target.dataset.id));
 }
 
 export function renderProjects(container) {
