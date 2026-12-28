@@ -16,8 +16,8 @@ function initWall() {
   };
   const inner = $('.wall-inner');
   inner.innerHTML = 
-    col(['haven', 'dukaan', 'lumora', 'wessmaacrm', 'velora', 'masterclass'], 'desktop') +
-    col(['diyar', 'worklink', 'nexora', 'deepfeel', 'brightstar', 'haven'], 'phone') +
+    col(['haven', 'dukaan', 'lumora', 'wessmaa', 'velora'], 'desktop') +
+    col(['diyar', 'worklink', 'nexora', 'deepfeel', 'brightstar', 'wessmaa'], 'phone') +
     col(['deepfeel', 'nexora', 'worklink', 'diyar', 'brightstar'], 'desktop');
   // Show the wall once its pictures are ready, so it never appears with holes in it.
   const ready = Promise.allSettled([...inner.querySelectorAll('img')].map((i) => i.decode()));
@@ -121,6 +121,16 @@ function initScroll() {
 
 renderProjects($('#sheets'));
 renderIndex($('#project-index'), $('#sheets'));
+
+// Load every project picture just before the section arrives, so jumping to one never shows an empty frame.
+new IntersectionObserver(
+  ([e], io) => {
+    if (!e.isIntersecting) return;
+    io.disconnect();
+    document.querySelectorAll('.sheet img').forEach((i) => (i.loading = 'eager'));
+  },
+  { rootMargin: '50% 0px' }
+).observe($('#work'));
 initWall();
 initBill();
 initSearch();

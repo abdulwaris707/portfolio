@@ -36,12 +36,12 @@ export const projects = [
     url: 'https://lumora-tau-flax.vercel.app/',
   },
   {
-    id: 'wessmaacrm',
-    name: 'Wessmaa CRM',
-    kind: 'Sales pipeline',
-    text: 'Helps sales teams find local businesses on Google Maps, organise them as leads and follow each one through to a sale.',
-    built: 'React',
-    url: 'https://wessmaa-crm.vercel.app/',
+    id: 'wessmaa',
+    name: 'WESSMAA',
+    kind: 'Agency website',
+    text: 'The full site for a digital agency: services, fixed-price packages, case studies you can filter by industry, and an instant quote form.',
+    built: 'Next.js',
+    url: 'https://wessmaa.com/',
   },
   {
     id: 'velora',
@@ -83,14 +83,6 @@ export const projects = [
     built: 'React',
     url: 'https://diyar-q4xh.vercel.app/',
   },
-  {
-    id: 'masterclass',
-    name: 'Masterclass',
-    kind: 'Landing page',
-    text: 'A single page for WESSMAA’s LinkedIn course, with two clear choices: join now or download the e-book.',
-    built: 'HTML, CSS, JavaScript',
-    url: 'https://wessmaa-link.vercel.app/',
-  },
 ];
 
 /** Quick links above the pages, so nobody has to scroll through all of them. */
@@ -121,8 +113,8 @@ export function renderProjects(container) {
           <a class="btn btn--sheet" href="${p.url}" target="_blank" rel="noopener">Open ${p.name}</a>
         </div>
         <a class="sheet-shots" href="${p.url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img class="shot-desktop" src="/projects/${p.id}/desktop.webp" width="1800" height="1125" alt="" loading="lazy" decoding="async">
-          <img class="shot-phone" src="/projects/${p.id}/phone.webp" width="585" height="1266" alt="" loading="lazy" decoding="async">
+          <img class="shot-desktop" src="/projects/${p.id}/desktop.webp" width="1800" height="1125" alt="" loading="lazy">
+          <img class="shot-phone" src="/projects/${p.id}/phone.webp" width="585" height="1266" alt="" loading="lazy">
         </a>
       </div>
     </article>`

@@ -107,9 +107,8 @@ h2 { font-size: clamp(2.6rem, 6.6vw, 6.25rem); }
 .sheet--dukaan { --bg: #1fb57f; --fg: #04241a; --btn: #04241a; --btn-fg: #dcfff1; }
 .sheet--brightstar { --bg: #f6bd41; --fg: #2a1c00; --btn: #2a1c00; --btn-fg: #fff0cc; }
 .sheet--worklink { --bg: #c3e58f; --fg: #14260a; --btn: #14260a; --btn-fg: #effbdc; }
-.sheet--wessmaacrm { --bg: #1b46c2; --fg: #f0f4ff; --btn: #ff7a3d; --btn-fg: #240c00; }
+.sheet--wessmaa { --bg: #1b46c2; --fg: #f0f4ff; --btn: #ff7a3d; --btn-fg: #240c00; }
 .sheet--deepfeel { --bg: #e6aeb0; --fg: #32121a; --btn: #32121a; --btn-fg: #ffeceb; }
-.sheet--masterclass { --bg: #ffd9ab; --fg: #101c42; --btn: #101c42; --btn-fg: #fff1e0; }
 .sheet--diyar { --bg: #4a2c1a; --fg: #f8e8d3; --btn: #e8b67c; --btn-fg: #2e190d; }
 
 .sheet-page::after { content: ''; position: absolute; inset: 0; background: #05070f; opacity: 0; pointer-events: none; }
@@ -119,7 +118,7 @@ h2 { font-size: clamp(2.6rem, 6.6vw, 6.25rem); }
   font-size: clamp(3.9rem, 8.2vw, 8rem); font-weight: 800; line-height: 0.9; letter-spacing: -0.03em;
   font-variation-settings: 'wdth' 76; margin: 0.25rem 0 1.5rem -0.03em;
 }
-.sheet--masterclass .sheet-name { font-size: clamp(3.4rem, 6.4vw, 6.75rem); }
+.sheet--wessmaa .sheet-name { font-size: clamp(3.4rem, 6.9vw, 7rem); }
 .sheet-desc { max-width: 27rem; font-size: 1.125rem; }
 .sheet-built { margin-top: 1rem; font-size: 0.9375rem; }
 .btn--sheet { margin-top: 1.75rem; background: var(--btn); color: var(--btn-fg); }
